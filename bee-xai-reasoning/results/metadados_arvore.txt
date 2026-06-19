@@ -1,0 +1,1 @@
+{'depth': 5, 'fidelidade': 1.0, 'features': ['hive_weight', 'hive_temperature', 'hive_humidity']}

@@ -1,0 +1,3 @@
+Cluster ótimo identificado: 0
+Número de violações encontradas: 2
+Axioma verificado: Cluster_Otimo => (33 <= temperatura <= 36)

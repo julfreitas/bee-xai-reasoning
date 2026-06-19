@@ -1,0 +1,31 @@
+|--- hive_humidity <= 61.25
+|   |--- hive_weight <= 38.50
+|   |   |--- class: 0
+|   |--- hive_weight >  38.50
+|   |   |--- hive_humidity <= 60.85
+|   |   |   |--- hive_humidity <= 60.65
+|   |   |   |   |--- class: 1
+|   |   |   |--- hive_humidity >  60.65
+|   |   |   |   |--- hive_temperature <= 34.35
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- hive_temperature >  34.35
+|   |   |   |   |   |--- class: 2
+|   |   |--- hive_humidity >  60.85
+|   |   |   |--- hive_temperature <= 34.25
+|   |   |   |   |--- class: 1
+|   |   |   |--- hive_temperature >  34.25
+|   |   |   |   |--- class: 2
+|--- hive_humidity >  61.25
+|   |--- hive_weight <= 32.44
+|   |   |--- class: 0
+|   |--- hive_weight >  32.44
+|   |   |--- hive_temperature <= 34.15
+|   |   |   |--- class: 1
+|   |   |--- hive_temperature >  34.15
+|   |   |   |--- hive_temperature <= 34.25
+|   |   |   |   |--- hive_humidity <= 61.55
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- hive_humidity >  61.55
+|   |   |   |   |   |--- class: 2
+|   |   |   |--- hive_temperature >  34.25
+|   |   |   |   |--- class: 2

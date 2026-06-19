@@ -1,0 +1,3 @@
+regra,descricao,intervalo_temp_permitido,viola_minimo_33C,viola_maximo_36C
+0,hive_humidity <= 61.25 E hive_weight <= 38.50,"[-inf, inf]",True,True
+6,hive_humidity > 61.25 E hive_weight <= 32.44,"[-inf, inf]",True,True
